@@ -20,17 +20,18 @@
     {
       "title": "Information Sharing: When Traders Disagree",
       "authors": [],
-      "status": "Under Review",
+      "status": "Revise and Resubmit at Journal of Financial Markets",
       "links": {
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3751688"
       }
     },
     {
-      "title": "Higher-Order Information Design: A Partition-Based Approach",
+      "title": "Information Breadth, Epistemic Depth and Fragility",
       "authors": [],
       "status": "Under Review",
+      "note": "Subsumes: Higher-Order Information Design: A Partition-Based Approach",
       "links": {
-        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5982134"
+        "pdf": "Information_Breadth_Epistemic_Depth_Fragility.pdf"
       }
     },
     {
@@ -44,7 +45,14 @@
       "title": "Liquidity Portfolios",
       "authors": ["Philip H. Dybvig", "Michael Tehranchi"],
       "links": {
-        "pdf": "https://www.dropbox.com/scl/fi/6xlppcjvodmcctrcipeuo/Liquidity_portfolios.pdf?rlkey=6oc1fx33qx572rerf81s2loqi&st=l19zs45k&dl=0"
+        "pdf": "Liquidity_Portfolios.pdf"
+      }
+    },
+    {
+      "title": "Efficiency vs Resilience: Optimal Collateral With Delegated Validation in Proof of Stake Protocols",
+      "authors": ["Jorge Sabat", "Luana Zaccaria"],
+      "links": {
+        "pdf": "Efficiency_vs_Resilience.pdf"
       }
     },
     {

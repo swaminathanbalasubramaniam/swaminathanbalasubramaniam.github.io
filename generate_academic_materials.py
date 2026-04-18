@@ -89,6 +89,24 @@ def generate_website(papers):
             margin-bottom: 5px;
         }
         
+        .paper-status-under-review {
+            color: #555;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        .new-badge {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+        
         .paper-links a {
             color: #3498db;
             text-decoration: none;
@@ -123,14 +141,32 @@ def generate_website(papers):
     # Add papers
     for paper in papers:
         html += '    <div class="paper">\n'
-        html += f'        <div class="paper-title">{paper["title"]}</div>\n'
+        
+        # Title with NEW badge and/or Under Review status
+        title_html = f'        <div class="paper-title">{paper["title"]}'
+        
+        # Add Under Review in italics next to title
+        if paper.get('status') == 'Under Review':
+            title_html += ' <span style="font-weight: normal; font-style: italic; color: #555;">(Under Review)</span>'
+        
+        # Add NEW badge if applicable
+        if paper.get('status') == 'new':
+            title_html += '<span class="new-badge">NEW</span>'
+        
+        title_html += '</div>\n'
+        html += title_html
         
         if paper.get('authors'):
             authors_str = "with " + " and ".join(paper['authors'])
             html += f'        <div class="paper-authors">{authors_str}</div>\n'
         
-        if paper.get('status'):
+        # Status (green for published/invited/R&R, skip Under Review and "new")
+        if paper.get('status') and paper['status'] != 'new' and paper['status'] != 'Under Review':
             html += f'        <div class="paper-status">{paper["status"]}</div>\n'
+        
+        # Note (for subsumed papers, etc.)
+        if paper.get('note'):
+            html += f'        <div class="paper-authors" style="font-size: 0.95em; margin-top: 5px;">{paper["note"]}</div>\n'
         
         html += '        <div class="paper-links">\n'
         for link_type, url in paper['links'].items():
@@ -240,12 +276,24 @@ def generate_cv(papers):
             authors_run = paper_para.add_run(authors_str)
             authors_run.font.size = Pt(11)
         
-        # Status
-        if paper.get('status'):
+        # Status (skip "new" status in CV, show others)
+        if paper.get('status') and paper['status'] != 'new':
             paper_para.add_run('\n')
             status_run = paper_para.add_run(paper['status'])
             status_run.font.size = Pt(10)
-            status_run.font.color.rgb = RGBColor(0, 128, 0)
+            if paper['status'] == 'Under Review':
+                status_run.font.italic = True
+                status_run.font.color.rgb = RGBColor(85, 85, 85)
+            else:
+                status_run.font.color.rgb = RGBColor(0, 128, 0)
+        
+        # Note (for subsumed papers)
+        if paper.get('note'):
+            paper_para.add_run('\n')
+            note_run = paper_para.add_run(paper['note'])
+            note_run.font.size = Pt(9)
+            note_run.font.italic = True
+            note_run.font.color.rgb = RGBColor(85, 85, 85)
     
     # Teaching
     heading = doc.add_paragraph()
