@@ -170,7 +170,7 @@ def generate_website(papers):
         
         html += '        <div class="paper-links">\n'
         for link_type, url in paper['links'].items():
-            label = link_type.upper() if link_type == 'ssrn' else link_type.replace('_', ' ').title()
+            label = link_type.upper() if link_type in ('ssrn', 'pdf') else link_type.replace('_', ' ').title()
             html += f'            <a href="{url}" target="_blank">{label}</a>\n'
         html += '        </div>\n'
         html += '    </div>\n    \n'

@@ -42,25 +42,26 @@
       }
     },
     {
-      "title": "Liquidity Portfolios",
+      "title": "Liquidity Portfolios and Convenience Yields",
       "authors": ["Philip H. Dybvig", "Michael Tehranchi"],
       "links": {
-        "pdf": "Liquidity_Portfolios.pdf"
+        "pdf": "Liquidity_Portfolios.pdf",
+        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781998"
       }
     },
     {
-      "title": "Efficiency vs Resilience: Optimal Collateral With Delegated Validation in Proof of Stake Protocols",
+      "title": "Efficiency vs Resilience: Optimal Collateral in Proof of Stake Blockchains",
       "authors": ["Jorge Sabat", "Luana Zaccaria"],
       "links": {
-        "pdf": "Efficiency_vs_Resilience.pdf"
+        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7119841"
       }
     },
     {
-      "title": "When LLMs Agree Too Much",
-      "authors": ["Jorge Sabat"],
+      "title": "Do AI Assistants Reinforce Investor Beliefs? Evidence from Human and AI Replies",
+      "authors": ["Jorge Sabat", "Soumyajit Ray"],
       "status": "new",
       "links": {
-        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6075786"
+        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6814961"
       }
     },
     {
@@ -69,6 +70,15 @@
       "status": "new",
       "links": {
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6079846"
+      }
+    },
+    {
+      "title": "Predictable Trading Across Fragmented Markets",
+      "authors": [],
+      "status": "new",
+      "links": {
+        "pdf": "Predictable_Trading.pdf",
+        "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7783639"
       }
     }
   ]
