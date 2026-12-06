@@ -2,7 +2,10 @@
   "papers": [
     {
       "title": "Mergers and Acquisitions with Private Equity Intermediation",
-      "authors": ["Armando R. Gomes", "SangMok Lee"],
+      "authors": [
+        "Armando R. Gomes",
+        "SangMok Lee"
+      ],
       "status": "Published in Journal of Corporate Finance, August 2024",
       "links": {
         "published": "https://www.sciencedirect.com/science/article/pii/S0929119924000737",
@@ -10,18 +13,22 @@
       }
     },
     {
-      "title": "The Conversational Structure of Investor Disagreement: Evidence from Reddit Threads",
-      "authors": ["Jorge Sabat"],
-      "status": "Invited Submission at The Review of Corporate Finance Studies",
+      "title": "Conversational Disagreement: Evidence from Reddit Threads",
+      "authors": [
+        "Jorge Sabat"
+      ],
+      "status": "Published in The Review of Corporate Finance Studies, November 2026",
       "links": {
+        "published": "https://doi.org/10.1093/rcfs/cfag023",
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5984474"
       }
     },
     {
-      "title": "Information Sharing: When Traders Disagree",
+      "title": "Information Sharing among Disagreeing Traders",
       "authors": [],
       "status": "Revise and Resubmit at Journal of Financial Markets",
       "links": {
+        "pdf": "Information_Sharing.pdf",
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3751688"
       }
     },
@@ -36,14 +43,19 @@
     },
     {
       "title": "Hoarding, Stockouts, and Commodity Futures Prices During the Pandemic",
-      "authors": ["Alexander David"],
+      "authors": [
+        "Alexander David"
+      ],
       "links": {
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5027946"
       }
     },
     {
       "title": "Liquidity Portfolios and Convenience Yields",
-      "authors": ["Philip H. Dybvig", "Michael Tehranchi"],
+      "authors": [
+        "Philip H. Dybvig",
+        "Michael Tehranchi"
+      ],
       "links": {
         "pdf": "Liquidity_Portfolios.pdf",
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781998"
@@ -51,14 +63,20 @@
     },
     {
       "title": "Efficiency vs Resilience: Optimal Collateral in Proof of Stake Blockchains",
-      "authors": ["Jorge Sabat", "Luana Zaccaria"],
+      "authors": [
+        "Jorge Sabat",
+        "Luana Zaccaria"
+      ],
       "links": {
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7119841"
       }
     },
     {
       "title": "Do AI Assistants Reinforce Investor Beliefs? Evidence from Human and AI Replies",
-      "authors": ["Jorge Sabat", "Soumyajit Ray"],
+      "authors": [
+        "Jorge Sabat",
+        "Soumyajit Ray"
+      ],
       "status": "new",
       "links": {
         "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6814961"
